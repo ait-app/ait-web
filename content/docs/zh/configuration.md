@@ -93,4 +93,4 @@ export AIT_SERVER_MINIMAX_CODE_BIN=/absolute/path/to/mcode
 
 启用 MCP 的 daemon 在自身监听地址提供 `/mcp/agents`，例如 `http://127.0.0.1:7316/mcp/agents`。外部 MCP 客户端需显式配置地址，并通过 `Authorization: Bearer` 请求头提供本地 API 令牌。
 
-此入口可管理 Agent、工作区、终端与定时任务。新配置默认开启 MCP 和 Agent 注入：Codex、Claude、DSH ACP 与 MiniMax Code 可在打开原生会话时获得运行时专用连接；已有显式关闭配置保持关闭，其他 Provider 仍沿用各自配置。外部 MCP 客户端按上面的方式显式连接。自动注入的生效时机、可选 Unix socket 和工具参数见 [MCP 手册](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)。
+此入口可管理 Agent、工作区、终端与定时任务。新配置默认开启 MCP 和 Agent 注入：Codex、Claude、DSH ACP、MiniMax Code、OpenCode、Pi、Oh My Pi 与 Antigravity 可在打开原生会话时获得运行时专用连接；已有显式关闭配置保持关闭。外部 MCP 客户端按上面的方式显式连接。自动注入的生效时机、各 Provider 的交付方式、可选 Unix socket 和工具参数见 [MCP 手册](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)。
