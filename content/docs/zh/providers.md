@@ -59,7 +59,7 @@ MCP 和插件在 DSH 对应 profile 中管理。已有原生会话被 DSH 桌面
 
 Ait 使用 **AGY CLI**；只安装 Antigravity IDE 并不足够。安装 CLI 后，在工作电脑终端运行 `agy` 完成原生登录，再在 Ait 中选择 Antigravity。
 
-模型来自 `agy models`，支持多轮文本、文本附件、工具进度、用量与 conversation 恢复。默认保留本机权限；原生 headless 接口没有交互审批回传，需要询问的工具可能直接被拒绝。按任务需要配置 AGY 的原生权限，Ait 不会自动改写全局规则。
+主会话通过官方 `agy acp` 接口运行，模型来自 `agy models`。支持 ACP 的旧版 CLI 可继续使用其握手声明的能力；不支持 ACP 的 CLI 需要升级。支持多轮文本、文本附件、工具进度、用量与 conversation 恢复。默认保留本机权限；AGY 请求交互审批时，Full Access 以外的模式会拒绝该调用。开启 MCP 注入后，Ait 可在新的 ACP 会话中注入编排 MCP；此路径已用 AGY 1.5.18 验证。请按任务需要配置 AGY 的原生权限，Ait 不会改写全局规则。
 
 支持 PNG/JPEG/GIF/WebP 图片输入、文本附件、多轮文本、工具进度、用量与 conversation 恢复；运行中追加指导、完整原生历史导入和 rewind 尚未接入。安装、权限与诊断说明见 [Antigravity CLI 手册](https://github.com/ait-app/ait/blob/main/docs/operations/antigravity.md)。
 

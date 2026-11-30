@@ -59,7 +59,7 @@ Manage MCP and plugins in the corresponding DSH profile. If the DSH desktop app 
 
 Ait uses the **AGY CLI**. Installing the Antigravity IDE alone is not sufficient. After installing the CLI, run `agy` in the working computer’s terminal to complete native sign-in, then select Antigravity in Ait.
 
-Models come from `agy models`. Multi-turn text, text attachments, tool progress, usage, and conversation recovery are supported. Local permissions are preserved by default. The native headless interface has no interactive approval callback, so tools that require a question may be denied. Configure AGY’s native permissions for your task; Ait does not automatically change global rules.
+The main session uses the official `agy acp` interface. Models come from `agy models`. Older ACP-capable CLIs can continue with the capabilities they advertise; a CLI without ACP support needs to be upgraded. Multi-turn text, text attachments, tool progress, usage, and conversation recovery are supported. Local permissions are preserved by default, while interactive approvals requested by AGY are denied outside Full Access. Ait can inject its orchestration MCP into new ACP sessions when MCP injection is enabled; AGY 1.5.18 is the verified baseline for this path. Configure AGY’s native permissions for your task; Ait does not rewrite global rules.
 
 Image input (PNG/JPEG/GIF/WebP), text attachments, multi-turn text, tool progress, usage, and conversation recovery are supported. Guidance during an active turn, full native history import, and rewind are not integrated. See the [Antigravity CLI manual](https://github.com/ait-app/ait/blob/main/docs/operations/antigravity.md) for installation, permissions, and diagnostics.
 

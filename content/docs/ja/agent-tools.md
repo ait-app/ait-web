@@ -13,8 +13,8 @@ Ait daemon はワークスペース、エージェント、定期タスクのツ
 
 | プロバイダー | Ait MCP の設定 |
 | --- | --- |
-| Codex、Claude Code、DeepSeek Harness、MiniMax Code、OpenCode、Pi | 対応する対話セッションを開くときに daemon が設定できます。 |
-| Oh My Pi、Antigravity | プロバイダー側の MCP 設定を使います。Ait による自動設定はありません。 |
+| Codex、Claude Code、DeepSeek Harness、MiniMax Code、OpenCode、Pi、Oh My Pi | 対応する対話セッションを開くときに daemon が設定できます。 |
+| Antigravity | 公式の `agy acp` セッションを通じて daemon が設定します。検証済みの基準は AGY 1.5.18 です。古い AGY でセッションを開けない場合は、注入を無効にすると従来どおり起動できます。 |
 
 新しいセッションにツールが見つからない場合は、daemon の MCP 設定とプロバイダー側の同名の `ait` 設定を確認し、セッションを開き直します。設定を変更しても実行中のセッションは再起動されません。閲覧専用の履歴にはツールが追加されません。`agent_create` や `schedule_pause` など、一覧に表示される名前を使用します。[MCP の設定と外部クライアント](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)
 

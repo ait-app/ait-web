@@ -13,8 +13,8 @@ The Ait daemon exposes workspace, agent, and schedule tools through MCP. Availab
 
 | Provider | How it gets Ait MCP |
 | --- | --- |
-| Codex, Claude Code, DeepSeek Harness, MiniMax Code, OpenCode, Pi | The daemon can inject it when opening a compatible interactive session. |
-| Oh My Pi, Antigravity | These use the provider's own MCP configuration. Ait has no automatic injection for them. |
+| Codex, Claude Code, DeepSeek Harness, MiniMax Code, OpenCode, Pi, Oh My Pi | The daemon can inject it when opening a compatible interactive session. |
+| Antigravity | The daemon injects it through the official `agy acp` session. AGY 1.5.18 is the verified baseline; older AGY builds may need injection disabled if they cannot open the session. |
 
 If tools are missing in a new session, check the daemon's MCP injection setting and check for an existing `ait` entry in the provider configuration. Then reopen the session. Changes do not restart running sessions, and read-only history does not receive tools. Use the names shown in the catalog, such as `agent_create` and `schedule_pause`. [MCP setup and external clients](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)
 

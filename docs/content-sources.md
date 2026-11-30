@@ -1,5 +1,11 @@
 # 内容来源
 
+## 稳定下载与主线能力 0.3.1（2026-11-30）
+
+本轮以 Ait `origin/main` 的 [`bad79d40e1f69adf53854979958c776f280cc924`](https://github.com/ait-app/ait/commit/bad79d40e1f69adf53854979958c776f280cc924) 为源码基线，版本为 0.3.1，并将官网固定下载入口同步到 [v0.3.1 Release](https://github.com/ait-app/ait/releases/tag/v0.3.1)。
+
+本轮核对 `CHANGELOG.md`、`docs/operations/mcp.md`、`docs/operations/antigravity.md`、`docs/operations/headless-daemon.md` 与 `README.md`：更新三语 DMG 和独立 daemon 示例；修正 Ait MCP 自动注入范围（包含 Oh My Pi 与 Antigravity）；将 Antigravity 说明从旧 headless 接口改为官方 ACP，并记录 AGY 1.5.18 的验证基线与 Full Access 审批边界。未把 GitHub App PR Review 等需要额外配置的能力扩展成默认可用承诺。
+
 ## 稳定下载 0.3.0
 
 各语言 DMG、独立 daemon 下载与快速开始同步至 [v0.3.0](https://github.com/ait-app/ait/releases/tag/v0.3.0)。使用本批 BUILD-INFO 与 SHA256SUMS 核对的 COS 版本文件；历史迁移链接保留。
