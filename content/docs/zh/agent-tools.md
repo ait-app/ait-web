@@ -16,7 +16,7 @@ Ait daemon 通过 MCP 向兼容会话提供工作区、Agent 和定时任务等�
 | Codex、Claude Code、DeepSeek Harness、MiniMax Code、OpenCode、Pi、Oh My Pi | 在兼容的交互会话打开时可由 daemon 注入。 |
 | Antigravity | 通过官方 `agy acp` 会话由 daemon 注入。已验证基线为 AGY 1.5.18；如果旧版 AGY 无法打开会话，可关闭注入后再使用。 |
 
-若新会话看不到工具，确认 daemon 的 MCP 注入设置，检查 Provider 原生配置中是否已有同名 `ait` 项，然后重新打开会话。修改设置不会重建正在运行的会话，只读历史也不会注入。用工具目录中显示的名称，例如 `agent_create`、`schedule_pause`。外部客户端的设置和认证见 [MCP 手册](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)。
+若新会话看不到工具，确认 daemon 的 MCP 注入设置，检查 Provider 原生配置中是否已有同名 `ait` 项，然后重新打开会话。修改设置不会重建正在运行的会话，只读历史也不会注入。用工具目录中显示的名称，例如 `agent_create`、`schedule_pause`。全部 54 个工具的输入输出 Schema 见 [MCP 函数参考](/zh/docs/mcp-reference/)；外部客户端的设置和认证见 [MCP 手册](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)。
 
 ## 使用内置编排 Skill
 
