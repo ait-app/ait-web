@@ -450,7 +450,7 @@
   .prose blockquote p { color: #6b574d; }
   .prose table { width: 100%; display: block; overflow-x: auto; border-collapse: collapse; font-size: 13px; }
   .prose th { text-align: left; font-weight: 600; background: #f3f3ee; white-space: nowrap; }
-  .prose th, .prose td { padding: 11px 15px; border-bottom: 1px solid var(--line); }
+  .prose th, .prose td { padding: 11px 15px; border-bottom: 1px solid var(--line); vertical-align: top; }
   .prose td { color: var(--text-muted); min-width: 120px; }
   .prose hr { border: none; border-top: 1px solid var(--line); margin-block: 35px; }
   /* Documentation */
@@ -758,6 +758,8 @@
     .prose .quick-start-path { padding: 20px; }
     .prose pre { padding-inline: 15px; font-size: 11px; }
     .prose blockquote { padding-inline: 15px; font-size: 13px; }
+    .prose th, .prose td { padding: 10px 12px; }
+    .prose td:last-child { min-width: 210px; }
     .docs-pagination a { padding: 12px; }
     .docs-pagination strong { font-size: 12px; }
     .docs-pagination span { font-size: 10px; }

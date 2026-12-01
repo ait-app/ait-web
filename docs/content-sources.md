@@ -1,5 +1,17 @@
 # 内容来源
 
+## MCP 函数参考文档（2026-12-01）
+
+新增中英日三语 `/docs/mcp-reference/`（`content/docs/{zh,en,ja}/mcp-reference.md`，位于「参考与配置 / Reference / リファレンス」分组 `order: 6.2`），并在 `agent-tools.md` 与 `configuration.md` 增加互链。
+
+内容以 Ait `origin/main` 的 [`f47855660`](https://github.com/ait-app/ait/commit/f47855660) 为源码基线，逐一核对全部 54 个 MCP 工具的输入 Schema、输出 `structuredContent` 结构、动态字段（`hostId`、`ticketId`、作用域移除 `cwd`）、注解、已退役别名、权限分组与跨主机失败码：
+
+- 输入 Schema、注解、别名与动态改写：`crates/api/src/mcp/catalog.json`、`crates/api/src/mcp/catalog.rs`、`crates/api/src/mcp.rs`
+- 输出投影与工具执行：`crates/api/src/mcp/tools.rs`、`crates/api/src/mcp/tools/{creation,queries,notepad,schedules,overview,recall,tickets}.rs`、`crates/api/src/mcp/hosts.rs`
+- 权限分类与底层 RPC 响应：`crates/domain/src/bot/permissions.rs`、`crates/metadata/src/automation/protocol.rs`、`crates/bot/src/recall.rs`、`crates/bot/src/state/{recall,tickets}.rs`、`crates/provider/runtime/src/rpc/agent_execution{,/controls}.rs`、`packages/protocol/src/{messages,agent-types,agent-profile,workspace-notepad}.ts`、`packages/protocol/src/schedule/types.ts`、`packages/protocol/src/bot/{types,rpc-schemas}.ts`、`docs/operations/mcp.md`
+
+文档顶部已标明 `provider_usage_get`、`agent_list.level`、紧凑 Agent 快照、`permission_respond.requestingAgentId`、`providerModel` 与下一轮模式回执为 `v0.3.2` 之后进入 `main` 的能力，提醒用户以运行中 daemon 的 `tools/list` 为准。本次仅核对源码与静态网站构建，不对在线 daemon 执行端到端调用验收。
+
 ## 稳定下载与主线能力 0.3.1（2026-11-30）
 
 本轮以 Ait `origin/main` 的 [`bad79d40e1f69adf53854979958c776f280cc924`](https://github.com/ait-app/ait/commit/bad79d40e1f69adf53854979958c776f280cc924) 为源码基线，版本为 0.3.1，并将官网固定下载入口同步到 [v0.3.1 Release](https://github.com/ait-app/ait/releases/tag/v0.3.1)。

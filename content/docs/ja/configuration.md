@@ -93,4 +93,4 @@ export AIT_SERVER_MINIMAX_CODE_BIN=/absolute/path/to/mcode
 
 MCP を有効にすると、デーモンは自身のリスナー上に `/mcp/agents` を提供します（例: `http://127.0.0.1:7316/mcp/agents`）。MCP クライアントでエンドポイントを明示的に設定し、`Authorization: Bearer` ヘッダーにローカル API トークンを指定してください。
 
-このエンドポイントでは、エージェント、ワークスペース、ターミナル、スケジュールを管理できます。新規の設定では、MCP とエージェントへの注入が既定で有効になります。ネイティブセッションが開くと、Codex、Claude、DSH ACP、MiniMax Code、OpenCode、Pi、Oh My Pi、Antigravity は専用のランタイム接続を受け取れます。明示的に無効化されている既存の設定は無効のままです。外部の MCP クライアントは、上記のとおり明示的に接続します。有効化のタイミング、プロバイダーごとの配信方法、オプションの Unix ソケット、ツールのパラメーターについては、[MCP マニュアル](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)をご覧ください。
+このエンドポイントでは、エージェント、ワークスペース、ターミナル、スケジュールを管理できます。新規の設定では、MCP とエージェントへの注入が既定で有効になります。ネイティブセッションが開くと、Codex、Claude、DSH ACP、MiniMax Code、OpenCode、Pi、Oh My Pi、Antigravity は専用のランタイム接続を受け取れます。明示的に無効化されている既存の設定は無効のままです。外部の MCP クライアントは、上記のとおり明示的に接続します。全ツールの入出力スキーマは[MCP ツールリファレンス](/ja/docs/mcp-reference/)、有効化のタイミング、プロバイダーごとの配信方法、オプションの Unix ソケットについては[MCP マニュアル](https://github.com/ait-app/ait/blob/main/docs/operations/mcp.md)をご覧ください。
