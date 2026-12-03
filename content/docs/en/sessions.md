@@ -15,7 +15,7 @@ Open **Import session** from the sidebar, or the account menu when signed in. Ch
 
 Enter `/btw` or `/btw your question` in an existing session. Ask follow-ups in the floating window while the main task runs. The topic uses the readable context saved when you first ask, and keeps a separate conversation history. Select **Expand** to open a full session draft with the topic.
 
-BTW supports Codex, Claude Code, OpenCode, Pi, and Oh My Pi on a compatible client and Unix host. Use the [workspace notepad](/en/docs/workspaces/#workspace-notepad) to leave handoff notes for other sessions.
+BTW supports Codex, Claude Code, OpenCode, Pi, Oh My Pi, and Antigravity on a compatible client and Unix host. DeepSeek Harness and MiniMax Code are not connected to BTW. Use the [workspace notepad](/en/docs/workspaces/#workspace-notepad) to leave handoff notes for other sessions.
 
 ## View and manage a Goal
 

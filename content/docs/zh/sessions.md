@@ -15,7 +15,7 @@ order: 4.2
 
 在已有会话中输入 `/btw` 或 `/btw 你的问题`。主任务运行时也可在浮窗追问。话题沿用第一次提问时已保存的可读上下文，并独立保存问答。选择 **展开** 可将话题带入新的完整会话草稿。
 
-BTW 目前支持 Codex、Claude Code、OpenCode、Pi 和 Oh My Pi，需要兼容的客户端和 Unix 主机。跨会话交接可用[工作区记事本](/zh/docs/workspaces/#工作区记事本)。
+BTW 目前支持 Codex、Claude Code、OpenCode、Pi、Oh My Pi 和 Antigravity，需要兼容的客户端和 Unix 主机。DeepSeek Harness 和 MiniMax Code 尚未接入 BTW。跨会话交接可用[工作区记事本](/zh/docs/workspaces/#工作区记事本)。
 
 ## 查看和调整 Goal
 

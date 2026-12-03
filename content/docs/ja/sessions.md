@@ -15,7 +15,7 @@ order: 4.2
 
 既存の会話で `/btw` または `/btw 質問文` を入力します。主タスクの実行中も別ウィンドウで続けて質問できます。最初の質問時に保存済みの文脈を使用し、やり取りは別の履歴に保存します。**展開** で新しい通常セッションの下書きに引き継げます。
 
-BTW は対応クライアントと Unix ホスト上で Codex、Claude Code、OpenCode、Pi、Oh My Pi をサポートします。別セッションへの引き継ぎには[ワークスペースのメモ帳](/ja/docs/workspaces/#ワークスペースのメモ帳)を使えます。
+BTW は対応クライアントと Unix ホスト上で Codex、Claude Code、OpenCode、Pi、Oh My Pi、Antigravity をサポートします。DeepSeek Harness と MiniMax Code は BTW に接続されていません。別セッションへの引き継ぎには[ワークスペースのメモ帳](/ja/docs/workspaces/#ワークスペースのメモ帳)を使えます。
 
 ## Goal を確認・操作する
 

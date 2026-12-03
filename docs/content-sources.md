@@ -1,5 +1,11 @@
 # 内容来源
 
+## 稳定下载与主线能力 0.3.4（2026-12-03）
+
+本轮以 Ait `origin/main` 的 [`606dfb027de73a264f7820dc4b4ccb365b14e40d`](https://github.com/ait-app/ait/commit/606dfb027de73a264f7820dc4b4ccb365b14e40d) 为源码基线，稳定版为 0.3.4，并将官网固定下载入口同步到 [v0.3.4 Release](https://github.com/ait-app/ait/releases/tag/v0.3.4)。
+
+本轮核对 `CHANGELOG.md`、`docs/operations/antigravity.md`、`docs/operations/btw.md`、`docs/operations/mcp.md` 与 `docs/operations/releasing.md`：更新三语 DMG、独立 daemon 下载示例和版本范围；将 BTW 的 Antigravity 支持写入三语会话文档；修正 Antigravity 的交互审批边界，并补充 `ask_question` 统一提问卡片及旧版回退到聊天提问的说明。源码能力不等同于每个商店测试版已包含。
+
 ## 稳定下载与主线能力 0.3.1（2026-11-30）
 
 本轮以 Ait `origin/main` 的 [`bad79d40e1f69adf53854979958c776f280cc924`](https://github.com/ait-app/ait/commit/bad79d40e1f69adf53854979958c776f280cc924) 为源码基线，版本为 0.3.1，并将官网固定下载入口同步到 [v0.3.1 Release](https://github.com/ait-app/ait/releases/tag/v0.3.1)。

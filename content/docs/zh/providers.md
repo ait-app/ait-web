@@ -59,9 +59,9 @@ MCP 和插件在 DSH 对应 profile 中管理。已有原生会话被 DSH 桌面
 
 Ait 使用 **AGY CLI**；只安装 Antigravity IDE 并不足够。安装 CLI 后，在工作电脑终端运行 `agy` 完成原生登录，再在 Ait 中选择 Antigravity。
 
-主会话通过官方 `agy acp` 接口运行，模型来自 `agy models`。支持 ACP 的旧版 CLI 可继续使用其握手声明的能力；不支持 ACP 的 CLI 需要升级。支持多轮文本、文本附件、工具进度、用量与 conversation 恢复。默认保留本机权限；AGY 请求交互审批时，Full Access 以外的模式会拒绝该调用。开启 MCP 注入后，Ait 可在新的 ACP 会话中注入编排 MCP；此路径已用 AGY 1.5.18 验证。请按任务需要配置 AGY 的原生权限，Ait 不会改写全局规则。
+主会话通过官方 `agy acp` 接口运行，模型来自 `agy models`。支持 ACP 的旧版 CLI 可继续使用其握手声明的能力；不支持 ACP 的 CLI 需要升级。支持多轮文本、文本附件、工具进度、用量与 conversation 恢复。Local Permissions 等交互模式会在 AGY 请求工具审批时暂停并展示原生选项；Ait 将你选择的选项回传。Full Access 会自动批准工具调用；无人值守 Bot 仍会拒绝交互审批。开启 MCP 注入后，Ait 可在新的 ACP 会话中注入编排 MCP；此路径已用 AGY 1.5.18 验证。请按任务需要配置 AGY 的原生权限，Ait 不会改写全局规则。
 
-支持 PNG/JPEG/GIF/WebP 图片输入、文本附件、多轮文本、工具进度、用量与 conversation 恢复；运行中追加指导、完整原生历史导入和 rewind 尚未接入。安装、权限与诊断说明见 [Antigravity CLI 手册](https://github.com/ait-app/ait/blob/main/docs/operations/antigravity.md)。
+AGY 的 `ask_question` 工具使用统一提问卡片：可选择一个或多个选项，也可填写自由回答，提交后本轮继续。不发送受支持表单的旧版 AGY 会继续在聊天中提问。支持 PNG/JPEG/GIF/WebP 图片输入、文本附件、多轮文本、工具进度、用量与 conversation 恢复；运行中追加指导、完整原生历史导入和 rewind 尚未接入。安装、权限与诊断说明见 [Antigravity CLI 手册](https://github.com/ait-app/ait/blob/main/docs/operations/antigravity.md)。
 
 ## Pi
 
