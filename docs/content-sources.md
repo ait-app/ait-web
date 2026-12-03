@@ -1,5 +1,9 @@
 # 内容来源
 
+## 稳定下载 0.3.2
+
+各语言 DMG、独立 daemon 下载与快速开始同步至 [v0.3.2](https://github.com/ait-app/ait/releases/tag/v0.3.2)。使用本批 BUILD-INFO 与 SHA256SUMS 核对的 COS 版本文件；历史迁移链接保留。
+
 ## MCP 函数参考文档（2026-12-01）
 
 新增中英日三语 `/docs/mcp-reference/`（`content/docs/{zh,en,ja}/mcp-reference.md`，位于「参考与配置 / Reference / リファレンス」分组 `order: 6.2`），并在 `agent-tools.md` 与 `configuration.md` 增加互链。
