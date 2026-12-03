@@ -13,6 +13,6 @@ export default defineConfig({
   prerenderConflictBehavior: 'error',
   devToolbar: { enabled: false },
   outDir: './dist/',
-  markdown: { shikiConfig: { theme: 'github-light', wrap: true } },
+  markdown: { shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' }, wrap: true } },
   vite: { define: { __DEFAULT_LOCALE__: JSON.stringify('zh') } },
 });

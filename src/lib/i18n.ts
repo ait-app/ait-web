@@ -5,7 +5,7 @@ const zh = {
   community: { title: '加入 Ait 社群', description: '交流使用心得、分享反馈，和其他 Ait 用户一起探索。', telegram: '加入 Telegram 社群', wechat: '加入微信群', wechatAlt: 'Ait 微信群「rats for ait」入群二维码', wechatHint: '用微信扫一扫，或保存图片后在微信中识别。', wechatExpiry: '二维码有效期至', original: '查看 / 保存原图' },
   meta: { title: 'Ait — 你的 Agent，随时在场。', description: '在一个工作空间管理 Codex、Claude Code、OpenCode、Oh My Pi 等 Agent。让 Agent 在工作主机运行，从电脑、手机或浏览器接着做。', skip: '跳到内容' },
   a11y: { mainNav: '主导航', docsNav: '文档导航', adjacent: '相邻文档', categories: '文章分类', supportedAgents: '支持的 Agent', deviceScene: '多设备连接示意' },
-  nav: { product: '产品', blog: '博客', docs: '文档', webApp: 'Ait for Web', download: '获取 Ait', menu: '打开导航', close: '关闭', language: '切换语言', languages: '其他语言' },
+  nav: { product: '产品', blog: '博客', docs: '文档', webApp: 'Ait for Web', download: '获取 Ait', menu: '打开导航', close: '关闭', language: '切换语言', languages: '其他语言', theme: '切换主题', themeDark: '切换到暗色模式', themeLight: '切换到浅色模式' },
   footer: { tagline: '时刻准备着', product: '产品', resources: '探索', source: '源代码', releases: '版本发布', start: '快速上手', copyright: '为行动而生。', status: '主机运行 · 多端连接', rss: '订阅 RSS', support: '联系支持', privacy: '隐私政策' },
   home: {
     eyebrow: '为随时准备构建的你而生',
@@ -110,7 +110,7 @@ const en = {
   community: { title: 'Join the Ait community', description: 'Share tips, exchange feedback, and explore Ait with other users.', telegram: 'Join us on Telegram', wechat: 'Join our WeChat group', wechatAlt: 'QR code to join the Ait WeChat group “rats for ait”', wechatHint: 'Scan with WeChat, or save the image and open it in WeChat to scan.', wechatExpiry: 'QR code valid until', original: 'View / save full image' },
   meta: { title: 'Ait — Your agents. Within reach.', description: 'Run Codex, Claude Code, OpenCode, Oh My Pi, and more in one workspace on your working host. Pick up from your computer, phone, or browser.', skip: 'Skip to content' },
   a11y: { mainNav: 'Main navigation', docsNav: 'Documentation navigation', adjacent: 'Adjacent pages', categories: 'Article categories', supportedAgents: 'Supported agents', deviceScene: 'Multi-device connection illustration' },
-  nav: { product: 'Product', blog: 'Blog', docs: 'Docs', webApp: 'Ait for Web', download: 'Get Ait', menu: 'Open navigation', close: 'Close', language: 'Change language', languages: 'Other languages' },
+  nav: { product: 'Product', blog: 'Blog', docs: 'Docs', webApp: 'Ait for Web', download: 'Get Ait', menu: 'Open navigation', close: 'Close', language: 'Change language', languages: 'Other languages', theme: 'Toggle theme', themeDark: 'Switch to dark mode', themeLight: 'Switch to light mode' },
   footer: { tagline: 'always ready', product: 'Product', resources: 'Explore', source: 'Source code', releases: 'Releases', start: 'Quick start', copyright: 'Built for doing.', status: 'Runs on your host · Connect across devices', rss: 'Subscribe via RSS', support: 'Contact support', privacy: 'Privacy policy' },
   home: {
     eyebrow: 'For developers always ready to build',
@@ -215,7 +215,7 @@ const ja: typeof zh = {
   a11y: { mainNav: 'メインナビゲーション', docsNav: 'ドキュメントナビゲーション', adjacent: '前後のページ', categories: '記事カテゴリ', supportedAgents: '対応エージェント', deviceScene: 'マルチデバイス接続のイメージ' },
   appreciation: { title: 'Ait の開発を支援する', description: 'Ait がお役に立てたら、任意のチップで継続的な開発を応援していただけます。', action: 'WeChat でチップを送る', alt: 'Ait 開発支援用の WeChat 投げ銭コード', hint: 'WeChat でスキャンするか、画像を保存して WeChat で読み取ってください。ご支援ありがとうございます。', original: 'コードを表示 / 保存' },
   community: { title: 'Ait コミュニティに参加', description: '使い方のコツやフィードバックを共有し、ほかのユーザーと一緒に Ait を探求しましょう。', telegram: 'Telegram コミュニティに参加', wechat: 'WeChat グループに参加', wechatAlt: 'Ait の WeChat グループ「rats for ait」参加用 QR コード', wechatHint: 'WeChat でスキャンするか、画像を保存して WeChat で読み取ってください。', wechatExpiry: 'QR コードの有効期限', original: '元の画像を表示 / 保存' },
-  nav: { product: 'プロダクト', blog: 'ブログ', docs: 'ドキュメント', webApp: 'Ait for Web', download: 'Ait を入手', menu: 'ナビゲーションを開く', close: '閉じる', language: '言語を切り替える', languages: '他の言語' },
+  nav: { product: 'プロダクト', blog: 'ブログ', docs: 'ドキュメント', webApp: 'Ait for Web', download: 'Ait を入手', menu: 'ナビゲーションを開く', close: '閉じる', language: '言語を切り替える', languages: '他の言語', theme: 'テーマを切り替え', themeDark: 'ダークモードに切り替え', themeLight: 'ライトモードに切り替え' },
   footer: { tagline: 'いつでも、すぐそばに', product: 'プロダクト', resources: 'リソース', source: 'ソースコード', releases: 'リリース', start: 'クイックスタート', copyright: 'つくる人のために。', status: '作業ホストで実行 · 複数の端末から接続', rss: 'RSS を購読', support: 'サポートに連絡', privacy: 'プライバシーポリシー' },
   home: {
     eyebrow: 'いつでも形にできるあなたのために',

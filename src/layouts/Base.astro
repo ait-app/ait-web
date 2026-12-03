@@ -17,7 +17,24 @@ const canonical = canonicalFor(lang, path);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#FAFAF8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('ait-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.dataset.theme = saved;
+            const color = saved === 'dark' ? '#141413' : '#FAFAF8';
+            document.querySelectorAll('meta[name="theme-color"]').forEach(meta => {
+              meta.removeAttribute('media');
+              meta.setAttribute('content', color);
+            });
+          }
+        } catch {}
+      })();
+    </script>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <title>{pageTitle}</title>
@@ -45,6 +62,35 @@ const canonical = canonicalFor(lang, path);
       document.querySelectorAll<HTMLDetailsElement>('.mobile-nav, .language-menu').forEach(menu => {
         document.addEventListener('click', event => { if (!menu.contains(event.target as Node)) menu.open = false; });
         document.addEventListener('keydown', event => { if (event.key === 'Escape') menu.open = false; });
+      });
+      const darkMedia = window.matchMedia('(prefers-color-scheme: dark)');
+      const themeButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]')];
+      const themeMetas = [...document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')];
+      const activeTheme = (): 'light' | 'dark' => {
+        const explicit = document.documentElement.dataset.theme;
+        if (explicit === 'light' || explicit === 'dark') return explicit;
+        return darkMedia.matches ? 'dark' : 'light';
+      };
+      const syncThemeUi = () => {
+        const current = activeTheme();
+        const color = current === 'dark' ? '#141413' : '#FAFAF8';
+        if (document.documentElement.dataset.theme) {
+          themeMetas.forEach(meta => { meta.removeAttribute('media'); meta.content = color; });
+        }
+        themeButtons.forEach(button => {
+          const label = current === 'dark' ? button.dataset.labelLight : button.dataset.labelDark;
+          if (label) { button.setAttribute('aria-label', label); button.title = label; }
+        });
+      };
+      syncThemeUi();
+      themeButtons.forEach(button => button.addEventListener('click', () => {
+        const next = activeTheme() === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+        try { localStorage.setItem('ait-theme', next); } catch {}
+        syncThemeUi();
+      }));
+      darkMedia.addEventListener('change', () => {
+        if (!document.documentElement.dataset.theme) syncThemeUi();
       });
     </script>
   </body>
