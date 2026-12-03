@@ -12,5 +12,6 @@ const assets = {
   omp: 'omp.svg',
   minimax: 'minimax.svg',
 } satisfies Record<AgentProvider, string>;
+const monochrome = new Set<AgentProvider>(['deepseek-harness', 'opencode', 'antigravity', 'pi', 'omp', 'minimax']);
 ---
-<img class="provider-icon" src={`/providers/${assets[provider]}`} width={size} height={size} alt="" aria-hidden="true" />
+<img class:list={['provider-icon', { 'provider-icon-adapt': monochrome.has(provider) }]} src={`/providers/${assets[provider]}`} width={size} height={size} alt="" aria-hidden="true" />

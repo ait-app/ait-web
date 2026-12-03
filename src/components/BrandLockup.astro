@@ -1,0 +1,10 @@
+---
+import lockupSvg from '../../public/brand/ait-lockup-horizontal.svg?raw';
+
+// Reuse the production horizontal lockup SVG verbatim, letting the AIT wordmark follow currentColor in dark mode.
+const svg = lockupSvg
+  .replace('fill="#25282B"', 'fill="currentColor"')
+  .replace('<svg ', '<svg class="brand-lockup" aria-hidden="true" ')
+  .replace(/\srole="img"\saria-label="AIT"/, '');
+---
+<Fragment set:html={svg} />
