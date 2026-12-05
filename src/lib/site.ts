@@ -39,8 +39,8 @@ export const product = {
   latestRelease: 'https://github.com/ait-app/ait/releases/latest',
   googlePlayTesting: 'https://play.google.com/apps/testing/dev.ait.mobile',
   macDmgMirror: {
-    url: 'https://download.aitapp.cn/v0.3.2/Ait-0.3.2-macos-arm64.dmg',
-    version: '0.3.2',
+    url: 'https://download.aitapp.cn/v0.3.6/Ait-0.3.6-macos-arm64.dmg',
+    version: '0.3.6',
   },
 };
 export const pathFor = (lang: Language, path = '') => `/${lang}/${path ? `${path.replace(/^\/+|\/+$/g, '')}/` : ''}`;
