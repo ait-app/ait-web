@@ -37,7 +37,7 @@ Google Play 版は 18 歳以上の成人を対象としています。地域の�
 
 ### macOS Apple Silicon
 
-DMG を開き、Ait を「アプリケーション」にドラッグして起動します。ZIP をダウンロードして展開し、Ait を「アプリケーション」に移動する方法もあります。中国本土では[中国向けダウンロードミラー（DMG、v0.3.10）](https://download.aitapp.cn/v0.3.10/Ait-0.3.10-macos-arm64.dmg)を利用できます。
+DMG を開き、Ait を「アプリケーション」にドラッグして起動します。ZIP をダウンロードして展開し、Ait を「アプリケーション」に移動する方法もあります。中国本土では[中国向けダウンロードミラー（DMG、v0.3.14）](https://download.aitapp.cn/v0.3.14/Ait-0.3.14-macos-arm64.dmg)を利用できます。
 
 ### Linux x86_64
 
